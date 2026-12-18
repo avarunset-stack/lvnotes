@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Varun's Notes</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#4f46e5">
+<meta name="theme-color" content="#121214">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -13,18 +13,57 @@
 <meta name="apple-mobile-web-app-title" content="Varun's Notes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
-  html, body { margin:0; height:100%; background:#4f46e5; overflow:hidden; }
-  #app { position:fixed; inset:0; width:100%; height:100%; border:0; background:#fff; }
-  #msg { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center;
-         justify-content:center; gap:14px; color:#fff; font:16px/1.4 system-ui,sans-serif;
-         text-align:center; padding:24px; }
-  #msg.hide { display:none; }
-  button { font:inherit; padding:10px 20px; border:0; border-radius:10px; background:#fff; color:#4f46e5; }
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #121214;
+    overflow: hidden;
+  }
+  #app {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #121214;
+  }
+  #msg {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    color: #f4f4f5;
+    background: radial-gradient(circle at top, #1f1f24 0%, #121214 70%);
+    font: 500 16px/1.5 system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.01em;
+    text-align: center;
+    padding: 24px;
+  }
+  #msg.hide { display: none; }
+  button {
+    font: inherit;
+    font-weight: 600;
+    padding: 11px 24px;
+    border: 0;
+    border-radius: 12px;
+    background: #f4f4f5;
+    color: #121214;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+  button:active {
+    transform: scale(0.96);
+    opacity: 0.9;
+  }
 </style>
 </head>
 <body>
 <div id="msg"><div id="msgText">Loading Quick Capture…</div><button id="retry" hidden>Retry</button></div>
-<iframe id="app" title="Quick Capture"
+<iframe id="app" title=" Notes Learning Vault"
   allow="camera; microphone; geolocation; clipboard-read; clipboard-write; fullscreen"
   referrerpolicy="no-referrer-when-downgrade"></iframe>
 
